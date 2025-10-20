@@ -7,7 +7,7 @@
 
 import CoreMotion
 
-/// Maps cadence/step deltas to short, motivational messages.
+// Maps cadence, motivational messages.
 struct ActivityCoach {
     func message(cadenceSPM: Double?, recentStepDelta: Int) -> String {
         guard let spm = cadenceSPM else {

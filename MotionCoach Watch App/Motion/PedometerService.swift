@@ -26,8 +26,8 @@ final class PedometerService {
         isSimulator || CMPedometer.isStepCountingAvailable()
     }
 
-    /// Starts live updates from the given date and invokes the handler on the main thread.
-    /// Throttles updates to max once per 1 second.
+    // Starts live updates from the given date and starts the handler on the main thread.
+    // Throttles updates to max once per 1 second.
     func start(from start: Date = Date(),
                onUpdate: @escaping (CMPedometerData) -> Void,
                onError: @escaping (Error) -> Void) {

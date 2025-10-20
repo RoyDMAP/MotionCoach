@@ -66,23 +66,23 @@ final class MotionVM: ObservableObject {
             self.feedback = self.coach.message(cadenceSPM: spm, recentStepDelta: delta)
             self.lastSteps = steps
             
-            // BONUS 1: Goal progress (steps since app opened)
+            // Goal progress
             let sessionSteps = steps - self.startSteps
             self.goalProgress = min(1.0, Double(sessionSteps) / Double(self.goalSteps))
             
-            // BONUS 2: Haptics at milestones
+            // Haptics at milestones
             let currentMilestone = sessionSteps / self.hapticInterval
             if currentMilestone > self.lastHapticMilestone {
                 WKInterfaceDevice.current().play(.success)
                 self.lastHapticMilestone = currentMilestone
             }
             
-            // BONUS 2b: Haptics for high cadence
+            // Haptics for high cadence
             if let spm, spm > 110, delta > 0 {
                 WKInterfaceDevice.current().play(.start)
             }
             
-            // BONUS 3: Sparkline history (last 120 data points ≈ 120s)
+            // Sparkline history (last 120 data points ≈ 120s)
             let cadenceInt = spm.map { Int(round($0)) } ?? 0
             self.sparklineData.append(cadenceInt)
             if self.sparklineData.count > self.maxSparklinePoints {

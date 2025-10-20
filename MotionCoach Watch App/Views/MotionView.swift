@@ -14,7 +14,7 @@ struct MotionView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 4) {
-                // BONUS 1: Goal progress bar
+                // Goal progress bar
                 VStack(spacing: 2) {
                     HStack {
                         Text("Goal")
@@ -72,7 +72,7 @@ struct MotionView: View {
 
                 Divider().padding(.vertical, 2)
 
-                // BONUS 3: Sparkline (mini history)
+                // Sparkline (mini history)
                 if !vm.sparklineData.isEmpty {
                     VStack(spacing: 2) {
                         HStack {
@@ -138,7 +138,7 @@ struct MotionView: View {
             .padding(.horizontal, 8)
             .padding(.vertical, 6)
         }
-        // BONUS 4: Energy savvy - stop when off-screen
+        // Energy savvy - stop when off-screen
         .onChange(of: scenePhase) { _, newPhase in
             if newPhase == .background || newPhase == .inactive {
                 vm.stop()
@@ -147,7 +147,7 @@ struct MotionView: View {
     }
 }
 
-// BONUS 3: Simple sparkline component
+// Simple sparkline component
 struct SparklineView: View {
     let data: [Int]
     
