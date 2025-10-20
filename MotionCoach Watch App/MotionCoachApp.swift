@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct MotionCoach_Watch_AppApp: App {
+struct MotionCoachApp: App {
+    @StateObject private var vm = MotionVM()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MotionView()
+                .environmentObject(vm)
         }
     }
 }

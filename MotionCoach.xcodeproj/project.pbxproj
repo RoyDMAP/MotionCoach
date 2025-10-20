@@ -6,37 +6,9 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		913757862EA5FD6D00E15547 /* MotionCoach Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 913757852EA5FD6D00E15547 /* MotionCoach Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-/* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		913757872EA5FD6D00E15547 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 913757792EA5FD6D00E15547 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 913757842EA5FD6D00E15547;
-			remoteInfo = "MotionCoach Watch App";
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		913757952EA5FD6F00E15547 /* Embed Watch Content */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
-			dstSubfolderSpec = 16;
-			files = (
-				913757862EA5FD6D00E15547 /* MotionCoach Watch App.app in Embed Watch Content */,
-			);
-			name = "Embed Watch Content";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		9137577F2EA5FD6D00E15547 /* MotionCoach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MotionCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		913757852EA5FD6D00E15547 /* MotionCoach Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MotionCoach Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		913757A82EA6003500E15547 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -61,6 +33,7 @@
 		913757782EA5FD6D00E15547 = {
 			isa = PBXGroup;
 			children = (
+				913757A82EA6003500E15547 /* Info.plist */,
 				913757892EA5FD6D00E15547 /* MotionCoach Watch App */,
 				913757802EA5FD6D00E15547 /* Products */,
 			);
@@ -69,7 +42,6 @@
 		913757802EA5FD6D00E15547 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9137577F2EA5FD6D00E15547 /* MotionCoach.app */,
 				913757852EA5FD6D00E15547 /* MotionCoach Watch App.app */,
 			);
 			name = Products;
@@ -78,25 +50,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9137577E2EA5FD6D00E15547 /* MotionCoach */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 913757962EA5FD6F00E15547 /* Build configuration list for PBXNativeTarget "MotionCoach" */;
-			buildPhases = (
-				9137577D2EA5FD6D00E15547 /* Resources */,
-				913757952EA5FD6F00E15547 /* Embed Watch Content */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				913757882EA5FD6D00E15547 /* PBXTargetDependency */,
-			);
-			name = MotionCoach;
-			packageProductDependencies = (
-			);
-			productName = MotionCoach;
-			productReference = 9137577F2EA5FD6D00E15547 /* MotionCoach.app */;
-			productType = "com.apple.product-type.application.watchapp2-container";
-		};
 		913757842EA5FD6D00E15547 /* MotionCoach Watch App */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 913757922EA5FD6F00E15547 /* Build configuration list for PBXNativeTarget "MotionCoach Watch App" */;
@@ -129,9 +82,6 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					9137577E2EA5FD6D00E15547 = {
-						CreatedOnToolsVersion = 26.0.1;
-					};
 					913757842EA5FD6D00E15547 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
@@ -151,20 +101,12 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9137577E2EA5FD6D00E15547 /* MotionCoach */,
 				913757842EA5FD6D00E15547 /* MotionCoach Watch App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		9137577D2EA5FD6D00E15547 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		913757832EA5FD6D00E15547 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -183,14 +125,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		913757882EA5FD6D00E15547 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 913757842EA5FD6D00E15547 /* MotionCoach Watch App */;
-			targetProxy = 913757872EA5FD6D00E15547 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		913757902EA5FD6F00E15547 /* Debug */ = {
@@ -327,7 +261,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.app.MotionCoach.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.royd.MotionCoach.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -360,7 +294,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.app.MotionCoach.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.royd.MotionCoach.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -373,41 +307,6 @@
 				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
 				WATCHOS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Release;
-		};
-		913757972EA5FD6F00E15547 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 8344Y5PFV3;
-				INFOPLIST_KEY_CFBundleDisplayName = MotionCoach;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.app.MotionCoach;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		913757982EA5FD6F00E15547 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 8344Y5PFV3;
-				INFOPLIST_KEY_CFBundleDisplayName = MotionCoach;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.app.MotionCoach;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -428,15 +327,6 @@
 			buildConfigurations = (
 				913757932EA5FD6F00E15547 /* Debug */,
 				913757942EA5FD6F00E15547 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		913757962EA5FD6F00E15547 /* Build configuration list for PBXNativeTarget "MotionCoach" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				913757972EA5FD6F00E15547 /* Debug */,
-				913757982EA5FD6F00E15547 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
